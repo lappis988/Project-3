@@ -314,14 +314,22 @@ input:focus, select:focus {
     letter-spacing: 0.03em;
 }
 
-.num-col, .expense-table td.num-col {
-    text-align: right;
+.expense-table th.num-col, 
+.expense-table td.num-col {
+    text-align: left;
     font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.expense-table td.num-col {
     font-weight: 600;
 }
 
-.action-col, .expense-table td.action-col {
+.expense-table th.action-col,
+.expense-table td.action-col {
     text-align: right;
+    white-space: nowrap;
+    width: 90px;
 }
 
 .empty-state {

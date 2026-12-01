@@ -35,7 +35,7 @@ $(document).ready(function() {
     // --- Formatting & Calculations ---
     function formatCurrency(value) {
         const sign = value < 0 ? "-" : "";
-        return `${sign}$${Math.abs(value) .toFixed(2)}`;
+        return `${sign}€${Math.abs(value) .toFixed(2)}`;
     }
 
     function getCategoryTotals() {
