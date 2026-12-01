@@ -1,57 +1,52 @@
-# Project name
+# Budget Tracker
 
-**Author(s):** Write your name / the names of all authors here
+**Author:** Iida Lappalainen
 
 ## Project plan
 
 ### Project idea
 
-Briefly describe what your application does and who it is intended for.
+Budget planning
 
 ### Planned features
 
-List at least three features you plan to include in your application:
 
-- Feature 1
-- Feature 2
-- Feature 3
+- Adding budget
+- Expense tracker
+- Expense chart by categories
+- Expense table 
 
 ### Wireframe / sketch
 
-Add an image of your hand-drawn or digitally created application wireframe here. The wireframe should show the main view and the most important elements of your application.
 
-Example:
-
-![Wireframe](img/wireframe.png)
+![Wireframe](img/wireframe.jpg)
 
 ## Web links
 
-- **Published application:** [Add your GitHub Pages URL here](https://yourusername.github.io/your-repository/)
-- **GitHub repository:** [Add your repository URL here](https://github.com/yourusername/your-repository)
-- **Project video presentation:** [Add your video URL here](https://example.com/)
+- **Published application:** [GitHub Pages URL](https://lappis988.github.io/Project-3/)
+- **GitHub repository:** [Repository URL](https://github.com/lappis988/Project-3)
+- **Project video presentation:** [Video URL](https://video.laurea.fi/media/Project+3+-+Budget+Tracker+/0_vqiotid7)
 
 ## About the application
 
-**[Project name]** is a web application that ...
-
-Briefly describe the purpose of your application and its main features.
+**Budget Tracker** is a web application that allows you to make a budget and show you how much you have left and how much you have spent. It helps you to plan your money spending better.
 
 ## Technologies
-
-Describe the technologies you used and their role in your project.
 
 - HTML – page structure
 - CSS – styling and layout
 - JavaScript – functionality, DOM scripting and form validation
 - localStorage – saving data in the browser, if used
+- jQuery - Used with $ selectors and event handlers to listen for form submissions, budget updates, category filters, and delegated delete clicks, as well as dynamically creating/updating DOM elements and toggling classes.
+- Charts.js - Renders the spending-by-category doughnut chart and dynamically updates its slices and tooltips whenever expenses change.
+- Animate.css - Provides CSS animation classes (such as animate__fadeInDown, animate__fadeOut, animate__headShake, and animate__shakeX) for row transitions, form errors, and budget alerts.
 
 ## How to use the application
 
-Write short instructions for using the application.
 
 1. Open the published application using the link above.
 2. Fill in the form fields.
-3. Add, edit, remove or mark items as completed.
+3. Add and remove items as needed.
 4. Refresh the page and check whether data remains available in the browser, if you used localStorage.
 
 ## Running the application locally
@@ -62,52 +57,34 @@ Write short instructions for using the application.
 
 ## Screenshots
 
-Add at least one screenshot of your working application.
-
-Example:
-
 ![Screenshot of the application](img/screenshot.png)
 
 ## Known issues / limitations
 
-Describe any known bugs, missing features or other limitations.
+**Issue with chart sometimes. Don't know how to fix it.**
 
-If there are no known issues, write: **No known issues.**
-
-## Division of work
-
-*Complete this section only if you worked in a pair.*
-
-Describe how the work was divided and how the collaboration went.
-
-- Author 1: ...
-- Author 2: ...
 
 ## Self-assessment and learning reflection
 
-Reflect on your work and learning process.
 
 - What did I succeed in?
+  - Doing what I wanted to do
 - What was challenging?
+  - Get everything to work and lineup how I wanted to.
 - What would I improve if I had more time?
+  - Maybe the visual side.
 - What did I learn about HTML, CSS, JavaScript and DOM scripting?
+  - More things for sure. How to use them.
 - What remained unclear or what would I like to learn more about?
-- My self-assessed project grade: **xx/10 points**
+  - I'm not sure.
+- My self-assessed project grade: **9/10 points**
 
 ## Sources and acknowledgements
 
-List all sources, tutorials, images and code examples used in your project.
-
-If you used ChatGPT, GitHub Copilot or another AI tool, mention it here and briefly explain how it supported your work.
-
-- [Source or tutorial name](https://example.com/)
-- [Image source](https://example.com/)
-- AI tool used: ...
-  - How the tool was used: ...
+- AI tool used: Google Gemini
+  - How the tool was used:
+  To help me get ideas for project, helping with JavaScript and jQuery to work properly
 
 ## License
 
 This project is licensed under the MIT License.
-
-More information about adding a license to a GitHub repository:  
-https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/adding-a-license-to-a-repository
